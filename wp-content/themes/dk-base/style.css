@@ -1,0 +1,31 @@
+/*
+Theme Name: DK Base
+Description: Minimal block theme. Structure only; design lives in the child theme.
+Version: 1.0.0
+Requires at least: 6.7
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+Text Domain: dk-base
+*/
+
+.skip-link {
+	position: absolute;
+	left: 0.5rem;
+	top: -10rem;
+	z-index: 100000;
+	padding: 0.75rem 1rem;
+	background: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--base);
+}
+.skip-link:focus { top: 0.5rem; }
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent);
+	outline-offset: 2px;
+}
+
+img { height: auto; max-width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

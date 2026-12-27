@@ -1,0 +1,70 @@
+/* Inspired by Cybevra (agency home): monospace headings, blue glow, dotted dividers, pricing rows. */
+@font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrains-mono.woff2") format("woff2"); font-weight: 100 800; font-display: swap; }
+:root:root {
+	--wp--preset--color--base: #000; --wp--preset--color--surface: #0b0c10; --wp--preset--color--border: #20222c;
+	--wp--preset--color--muted: #a3a7b5; --wp--preset--color--contrast: #fff; --wp--preset--color--accent: #7f9dff;
+	--head: "JetBrains Mono", ui-monospace, monospace; --btn-r: 2px; --dk-radius: 2px;
+	--hero-size: clamp(1.9rem, 1rem + 3.1vw, 3.4rem); --hero-weight: 500; --hero-track: -.05em; --lead: #fff;
+	--grad: linear-gradient(90deg, #a9d2ff, #7f7bff);
+}
+body { background: #000; }
+h2 { font-weight: 500; letter-spacing: -.05em; font-size: clamp(1.7rem, 1.1rem + 2vw, 2.7rem); line-height: 1.2; }
+h3 { font-weight: 500; letter-spacing: -.03em; }
+.wp-element-button, .dk-nav .dk-nav-cta .wp-block-navigation-item__content { background: var(--grad); color: #05060f; border: 0; }
+.wp-element-button::after { content: "→"; margin-left: .9rem; padding-left: .9rem; border-left: 1px solid rgb(0 0 0 / .3); }
+.wp-element-button:hover { background: #fff; }
+.wp-element-button:hover::after { color: #000; }
+.dk-btn-ghost .wp-element-button { background: rgb(40 44 80 / .75); box-shadow: none; }
+.dk-btn-ghost .wp-element-button::after { border-color: rgb(255 255 255 / .2); }
+
+.wp-site-blocks > header { background: rgb(3 4 20 / .7); border-color: rgb(255 255 255 / .14); }
+.dk-nav .wp-block-navigation-item__content { color: #fff; }
+
+.dk-eyebrow { padding: .35rem .85rem; border: 1px solid #3a4160; border-radius: 999px; font-size: .75rem; letter-spacing: 0; text-transform: none; }
+.dk-eyebrow::before { display: none; }
+
+/* Hero: headline top left, second line bottom right, glowing shield between */
+.dk-hero { min-height: min(50rem, 92svh); text-align: left; justify-content: space-between; background: radial-gradient(45rem 34rem at 52% 45%, #2a2bd6, #0c0c5a 45%, #02020d 80%); }
+.dk-hero.dk-hero > * { width: 100%; max-width: var(--wide); }
+.dk-hero.dk-hero > .dk-eyebrow { width: fit-content; margin-inline: max(0px, calc((100% - var(--wide)) / 2)) auto !important; border-color: #6f79d8; color: #dfe5ff; }
+.dk-hero .dk-eyebrow { justify-content: flex-start; }
+.dk-hero h1 { text-wrap: balance; }
+.dk-hero h1, .dk-hero .dk-lead { font-size: var(--hero-size); padding-right: 52%; }
+.dk-hero .dk-lead { margin-top: auto; padding: 0 0 0 56%; }
+.dk-hero .wp-block-buttons { justify-content: flex-start; margin-top: 1.5rem; }
+.dk-hero::before { inset: 12% 0 12%; background: linear-gradient(180deg, rgb(169 210 255 / .95), rgb(75 61 255 / .25)); mask: var(--ic-shield) center / contain no-repeat, repeating-linear-gradient(0deg, #000 0 2px, transparent 2px 7px); mask-composite: intersect; opacity: .55; }
+
+/* Dotted band between sections */
+.dk-section { border: 0; padding-top: calc(var(--wp--preset--spacing--70) + 3rem); }
+.dk-section::after { content: ""; position: absolute; top: 0; left: var(--gut); right: var(--gut); height: 2.75rem; border-block: 1px solid #1d2030;
+	background: radial-gradient(circle at 0 0, #7f9dff 3px, transparent 4px), radial-gradient(circle at 0 100%, #7f9dff 3px, transparent 4px), radial-gradient(circle at 100% 0, #7f9dff 3px, transparent 4px), radial-gradient(circle at 100% 100%, #7f9dff 3px, transparent 4px), radial-gradient(circle, #23273a 1px, transparent 1.4px) 0 0 / 9px 9px; }
+
+.dk-points { max-width: 60rem; margin-inline: auto; }
+.dk-point { grid-template-columns: 3.5rem 17rem 1fr; align-items: baseline; padding-block: 1.75rem; }
+.dk-point::before { font-family: var(--head); grid-row: auto; padding: 0; }
+.dk-point h3 { grid-column: 2; }
+.dk-point p { grid-column: 3; margin-top: 0; }
+
+/* Pricing rows */
+.dk-services { --cards: 1fr; --cards-md: 1fr; }
+.dk-card { display: grid; grid-template-columns: 1.25fr 1fr; column-gap: 0; align-content: start; padding: 0; border: 0; border-radius: 2px; background: radial-gradient(22rem 14rem at 0 0, #31507c, transparent) , #0d0e12; }
+.dk-card::after, .dk-card h3::before { display: none; }
+.dk-card > * + * { margin-top: 0; }
+.dk-card > * { grid-column: 1; padding: .3rem 2rem; }
+.dk-card > h3 { padding-top: 2rem; }
+.dk-card .dk-price { font-family: var(--head); font-size: 1.6rem; }
+.dk-card .dk-list, .dk-card .dk-list ~ p { grid-column: 2; border-left: 1px solid #20222c; background: #101116; }
+.dk-card .dk-list { grid-row: 1 / span 4; padding: 2rem 2rem .8rem; }
+.dk-card .dk-list ~ p { grid-row: 5; padding: .5rem 2rem 2rem; }
+.dk-card p.dk-perk { justify-self: start; margin: .4rem 2rem; padding: .5rem .9rem; border: 0; color: #05060f; background: var(--grad); border-radius: 2px; }
+.dk-list li::before { left: 0; top: .5em; width: .55rem; height: .55rem; border: 0; border-radius: 50%; background: #fff; transform: none; }
+
+.dk-agencies .dk-split { border: 1px solid var(--dk-line); background: radial-gradient(40rem 20rem at 100% 100%, #17205c, transparent), #07080c; padding: clamp(1.5rem, 4vw, 3.5rem); }
+.dk-facts strong { font-family: var(--head); font-weight: 500; color: #a9c4ff; }
+.dk-about > .dk-eyebrow { margin-inline: auto !important; }
+.dk-contact::before { inset: 0; height: auto; background: radial-gradient(60% 90% at 50% 110%, #2a2bd6, transparent); }
+@media (max-width: 781px) {
+	.dk-hero h1 { padding-right: 0; } .dk-hero .dk-lead { padding-left: 0; }
+	.dk-point { grid-template-columns: 2.5rem 1fr; } .dk-point p { grid-column: 2; margin-top: .5rem; }
+	.dk-card { grid-template-columns: 1fr; } .dk-card .dk-list, .dk-card .dk-list ~ p { grid-column: 1; grid-row: auto; border-left: 0; } .dk-card > p:nth-last-child(3) { padding-bottom: 1.5rem; }
+}

@@ -1,0 +1,49 @@
+/* Inspired by Vanguard Cyber: black and cyan, light rays, numbered cards. */
+:root:root {
+	--wp--preset--color--base: #000; --wp--preset--color--surface: #05090b; --wp--preset--color--border: #12333a;
+	--wp--preset--color--muted: #9aa7ab; --wp--preset--color--contrast: #fff; --wp--preset--color--accent: #00e5ff;
+	--dk-radius: 8px; --hero-weight: 750; --hero-track: -.05em; --lead: #00e5ff;
+}
+body { background: #000; }
+h2 { font-weight: 720; letter-spacing: -.045em; }
+
+.wp-site-blocks > header { background: rgb(6 7 14 / .88); border-color: #14141f; }
+.dk-nav, .dk-header .wp-block-site-title { font-size: .78rem; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
+.dk-nav .wp-block-navigation-item__content { color: #e4eaec; }
+.dk-nav .dk-nav-cta .wp-block-navigation-item__content { background: var(--dk-accent); color: #000; border-color: var(--dk-accent); letter-spacing: 0; text-transform: none; }
+
+.dk-eyebrow { padding: .5rem 1rem; border: 1px solid #0b5a66; border-radius: 999px; background: rgb(0 229 255 / .07); box-shadow: 0 0 24px rgb(0 229 255 / .12); font-size: .72rem; letter-spacing: .12em; }
+
+/* Fans of light from two corners */
+.dk-hero { min-height: min(52rem, 94svh); }
+:root { --rays: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 600' preserveAspectRatio='none'%3E%3Cpath d='M0 600C150 600 420 640 900 300M0 589C156 591 425 637 900 314M0 578C162 582 430 634 900 328M0 567C168 573 435 631 900 342M0 556C174 564 440 628 900 356M0 545C180 555 445 625 900 370M0 534C186 546 450 622 900 384M0 523C192 537 455 619 900 398M0 512C198 528 460 616 900 412M0 501C204 519 465 613 900 426M0 490C210 510 470 610 900 440M0 479C216 501 475 607 900 454M0 468C222 492 480 604 900 468M0 457C228 483 485 601 900 482M0 446C234 474 490 598 900 496M0 435C240 465 495 595 900 510M0 424C246 456 500 592 900 524M0 413C252 447 505 589 900 538M0 402C258 438 510 586 900 552M0 391C264 429 515 583 900 566M0 380C270 420 520 580 900 580M0 369C276 411 525 577 900 594M0 358C282 402 530 574 900 608M0 347C288 393 535 571 900 622M0 336C294 384 540 568 900 636M0 325C300 375 545 565 900 650M0 314C306 366 550 562 900 664M0 303C312 357 555 559 900 678M0 292C318 348 560 556 900 692M0 281C324 339 565 553 900 706M0 270C330 330 570 550 900 720M0 259C336 321 575 547 900 734M0 248C342 312 580 544 900 748M0 237C348 303 585 541 900 762M0 226C354 294 590 538 900 776M0 215C360 285 595 535 900 790M0 204C366 276 600 532 900 804M0 193C372 267 605 529 900 818M0 182C378 258 610 526 900 832M0 171C384 249 615 523 900 846M0 160C390 240 620 520 900 860M0 149C396 231 625 517 900 874M0 138C402 222 630 514 900 888M0 127C408 213 635 511 900 902M0 116C414 204 640 508 900 916M0 105C420 195 645 505 900 930' fill='none' stroke='%2300e5ff' stroke-width='1.3'/%3E%3C/svg%3E"); --fan: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 700' preserveAspectRatio='none'%3E%3Cpath d='M900 0C760 120 640 330 420 700M900 9C755 128 636 337 412 700M900 18C750 136 632 344 404 700M900 27C745 144 628 351 396 700M900 36C740 152 624 358 388 700M900 45C735 160 620 365 380 700M900 54C730 168 616 372 372 700M900 63C725 176 612 379 364 700M900 72C720 184 608 386 356 700M900 81C715 192 604 393 348 700M900 90C710 200 600 400 340 700M900 99C705 208 596 407 332 700M900 108C700 216 592 414 324 700M900 117C695 224 588 421 316 700M900 126C690 232 584 428 308 700M900 135C685 240 580 435 300 700M900 144C680 248 576 442 292 700M900 153C675 256 572 449 284 700M900 162C670 264 568 456 276 700M900 171C665 272 564 463 268 700M900 180C660 280 560 470 260 700M900 189C655 288 556 477 252 700M900 198C650 296 552 484 244 700M900 207C645 304 548 491 236 700M900 216C640 312 544 498 228 700M900 225C635 320 540 505 220 700M900 234C630 328 536 512 212 700M900 243C625 336 532 519 204 700M900 252C620 344 528 526 196 700M900 261C615 352 524 533 188 700M900 270C610 360 520 540 180 700M900 279C605 368 516 547 172 700M900 288C600 376 512 554 164 700M900 297C595 384 508 561 156 700M900 306C590 392 504 568 148 700M900 315C585 400 500 575 140 700M900 324C580 408 496 582 132 700M900 333C575 416 492 589 124 700M900 342C570 424 488 596 116 700M900 351C565 432 484 603 108 700M900 360C560 440 480 610 100 700M900 369C555 448 476 617 92 700M900 378C550 456 472 624 84 700M900 387C545 464 468 631 76 700' fill='none' stroke='%2300e5ff' stroke-width='1.3'/%3E%3C/svg%3E"); }
+.dk-hero::before { inset: 35% 45% 0 0; background: var(--rays) center / 100% 100% no-repeat; mask: radial-gradient(ellipse 95% 95% at 0 100%, #000 20%, transparent 85%); }
+.dk-hero::after { inset: 0 0 0 52%; background: var(--fan) center / 100% 100% no-repeat; mask: radial-gradient(ellipse 80% 90% at 100% 60%, #000 20%, transparent 80%); }
+
+.dk-points { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.dk-point { display: block; padding: 1.75rem; border: 1px solid var(--dk-line); border-radius: 8px; background: linear-gradient(180deg, #061013, #000); }
+.dk-point:last-child { border-color: var(--dk-line); }
+.dk-point::before { display: block; padding: 0 0 .75rem; font-weight: 700; }
+.dk-point p { font-size: .95rem; }
+
+.dk-services { overflow: clip; }
+.dk-services::before { content: ""; position: absolute; z-index: -1; inset: 0 0 0 48%; background: var(--fan) center / 100% 100% no-repeat; mask: linear-gradient(#000, transparent 85%); opacity: .5; }
+.dk-card { background: rgb(0 0 0 / .84); border-color: var(--dk-line); }
+.dk-card::after { display: none; }
+.dk-card h3::before { width: 2.3rem; height: 2.3rem; border-radius: 7px; background: var(--dk-accent); mask: var(--ic) center / 1.3rem no-repeat; box-shadow: none; }
+.dk-card h3 { flex-direction: column; align-items: flex-start; }
+.dk-card h3::before { margin-left: -.5rem; }
+.dk-card .dk-price { padding-bottom: 1rem; border-bottom: 1px solid #0b5a66; font-weight: 720; }
+
+.dk-agencies .dk-checks li { margin-bottom: .75rem; padding: 1.25rem 1.25rem 1.25rem 3.25rem; border: 1px solid var(--dk-line); border-radius: 8px; }
+.dk-checks li::before { left: 1.25rem; }
+
+.dk-facts { gap: 1rem; }
+.dk-facts li:nth-child(n) { padding: 1.5rem; border: 1px solid var(--dk-line); border-radius: 8px; font-size: .95rem; }
+.dk-facts strong { color: var(--dk-accent); }
+@media (max-width: 781px) { .dk-facts { display: grid; } }
+
+.dk-contact { padding-block: 9rem; }
+.dk-contact::before { inset: 0 50% 0 0; height: auto; background: var(--rays) center / 100% 100% no-repeat; mask: radial-gradient(ellipse at 0 100%, #000 25%, transparent 75%); }
+@media (min-width: 782px) and (max-width: 1099px) { .dk-points { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 781px) { .dk-hero::before, .dk-hero::after { opacity: .4; } }
