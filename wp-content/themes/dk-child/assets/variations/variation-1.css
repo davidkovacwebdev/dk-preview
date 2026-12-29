@@ -1,0 +1,6 @@
+/* Variation 1: Fern on soft sage instead of white. */
+:root:root {
+	--wp--preset--color--base: #dde8d6; --wp--preset--color--surface: #eef4ea; --wp--preset--color--muted: #405046; --wp--preset--color--accent: #14573a;
+	--panel: #14573a; --alt: #cbdcc2; --card: #eef4ea; --tile: #c3dbb3; --band: #14573a;
+}
+.dk-about .dk-links { --pill: var(--tile); }

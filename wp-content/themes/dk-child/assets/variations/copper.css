@@ -1,0 +1,39 @@
+/* Copper: warm charcoal, copper accent, brushed-metal shield. */
+@font-face { font-family: "Red Hat Display"; src: url("fonts/red-hat-display.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+:root:root {
+	--wp--preset--color--base: #1b1a19; --wp--preset--color--surface: #272523; --wp--preset--color--border: #3b3835;
+	--wp--preset--color--muted: #bdb6af; --wp--preset--color--contrast: #f7f3ef; --wp--preset--color--accent: #f0a274;
+	--display: "Red Hat Display", system-ui, sans-serif; --btn-r: 10px; --btn-fg: #1b1a19;
+	--hero-size: clamp(2.6rem, 1.4rem + 4.3vw, 5rem); --hero-weight: 700; --lead: #d8d1ca;
+}
+h2, h3 { font-weight: 700; }
+.dk-hero { text-align: left; }
+.dk-hero .dk-eyebrow, .dk-hero .wp-block-buttons { justify-content: flex-start; }
+.dk-hero h1 { max-width: 11em !important; }
+.dk-hero::before { right: var(--side); top: 50%; translate: 0 -50%; width: min(33vw, 27rem);
+	background: repeating-linear-gradient(0deg, #1b1a19 0 5px, transparent 5px 17px), linear-gradient(115deg, #f8c9a8, #c9713f 38%, #7c3f20 62%, #dd8c5c); }
+.dk-services .dk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dk-services { background: #211f1e; }
+.dk-card { background: #2d2a28; }
+.dk-card .dk-price { color: var(--dk-accent); }
+.dk-agencies .dk-split { padding: clamp(1.75rem, 5vw, 4rem); border-radius: 24px; background: #f0a274; color: #1b1a19; }
+.dk-agencies :is(.dk-eyebrow, .dk-muted, h2) { color: #1b1a19; }
+.dk-agencies .wp-element-button { background: #1b1a19; color: #fff; }
+.dk-agencies .dk-checks li { background: #f7c3a2; }
+.dk-about { background: #211f1e; }
+.dk-about .dk-links { --pill: #35312e; }
+.dk-contact.dk-contact > h2.has-text-align-center { text-align: left; }
+.dk-contact .wp-block-buttons { justify-content: flex-start; }
+@media (min-width: 782px) {
+	.dk-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.dk-agencies .dk-checks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.dk-about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); column-gap: 4rem; }
+	.dk-about > .dk-eyebrow { grid-column: 1 / -1; }
+	.dk-about .dk-sign { flex-direction: column; align-items: flex-start; }
+	.dk-about .dk-portrait { width: 12rem; }
+	.dk-contact { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+	.dk-contact > .wp-block-buttons { margin: 0; flex: none; }
+}
+@media (max-width: 1000px) {
+	.dk-hero::before { position: relative; order: 9; right: auto; top: auto; translate: none; width: 13rem; margin-top: 3rem; }
+}

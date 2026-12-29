@@ -1,4 +1,4 @@
-/* About: numbers count up once when they scroll into view. The final text is always in the HTML. */
+/* About and hero: numbers count up once when they scroll into view. The final text is always in the HTML. */
 ( () => {
 	if ( ! ( 'IntersectionObserver' in window ) || matchMedia( '(prefers-reduced-motion: reduce)' ).matches ) return;
 
@@ -29,5 +29,5 @@
 		count( e.target );
 	} ), { rootMargin: '0px 0px -12% 0px' } );
 
-	document.querySelectorAll( '.dk-facts strong' ).forEach( ( el ) => io.observe( el ) );
+	document.querySelectorAll( '.dk-facts strong, .dk-visual b' ).forEach( ( el ) => io.observe( el ) );
 } )();

@@ -1,0 +1,3 @@
+/* Variation 8: a site built from plugin blocks, one of them broken. Drawn as inline SVG in inc/variations.php. */
+.dk-hero.dk-hero > .dk-visual { left: 53%; }
+@media (max-width: 1000px) { .dk-hero.dk-hero > .dk-visual { left: auto; } }

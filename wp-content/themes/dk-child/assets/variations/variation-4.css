@@ -1,0 +1,15 @@
+/* Variation 4: Fern crossed with Copper. Dark green hero, copper shield and buttons, warm sand sections. */
+:root:root {
+	--wp--preset--color--base: #ece4d8; --wp--preset--color--surface: #f8f3eb; --wp--preset--color--muted: #4f5049; --wp--preset--color--accent: #8a4220;
+	--stripes: repeating-linear-gradient(0deg, #173f2f 0 5px, transparent 5px 17px), linear-gradient(115deg, #f8c9a8, #c9713f 38%, #7c3f20 62%, #dd8c5c);
+	--alt: #ddd2c1; --card: #f8f3eb; --tile: #f0c9ac; --panel: #173f2f; --btn-bg: #173f2f;
+	--band: #173f2f; --band-accent: #f0a274; --band-btn: #f0a274;
+}
+.wp-site-blocks > header, .dk-hero { background: #173f2f; --focus: #fff; }
+.wp-site-blocks > header :is(.wp-block-site-title a, .dk-nav a.wp-block-navigation-item__content, .dk-var summary) { color: #fff; }
+.dk-header .dk-nav .dk-nav-cta a.wp-block-navigation-item__content { background: #f0a274; color: #13241b; }
+.dk-hero { color: #fff; --btn-bg: #f0a274; --btn-fg: #13241b; --btn-hover: #fff; --btn-hover-fg: #13241b; }
+.dk-hero .dk-lead { color: #dfe6dc; }
+.dk-hero .dk-eyebrow { color: #f0a274; }
+.dk-hero h1 { color: #fff; }
+.dk-about .dk-links { --pill: var(--tile); }
