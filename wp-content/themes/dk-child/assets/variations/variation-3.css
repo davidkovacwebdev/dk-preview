@@ -1,8 +1,0 @@
-/* Variation 3: Fern at night, dark forest green throughout. */
-html { color-scheme: dark; }
-:root:root {
-	--wp--preset--color--base: #10291e; --wp--preset--color--surface: #1b3b2c; --wp--preset--color--border: #2e5341; --wp--preset--color--muted: #b9ccbe; --wp--preset--color--contrast: #f1f7ec; --wp--preset--color--accent: #bfe0a0;
-	--lead: #cddccf; --btn-fg: #10291e;
-	--panel: #1f4a36; --alt: #153325; --card: #204433; --tile: #28533e;
-	--band: #bfe0a0; --band-text: #10291e; --band-accent: #17553a; --band-btn: #10291e; --band-btn-fg: #fff;
-}

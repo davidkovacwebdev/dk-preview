@@ -1,8 +1,0 @@
-/* Variation 6: sample scan report in the hero. */
-.dk-visual { padding: 2rem; border-radius: 20px; background: var(--g-50); color: var(--g-950); box-shadow: 14px 14px 0 var(--g-800); }
-.dk-visual .t { font: 750 1.5rem/1.2 "Figtree", system-ui, sans-serif; }
-.dk-visual ul { display: grid; gap: .5rem; margin-block: 1.25rem; }
-.dk-visual li { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1rem; border-radius: 12px; background: var(--g-100); font-weight: 600; }
-.dk-visual li svg { flex: none; width: 1.6rem; }
-.dk-visual li.bad { background: #fbe3dc; color: #7d1f0d; }
-.dk-visual .n { color: #3f564a; font-size: .9375rem; }

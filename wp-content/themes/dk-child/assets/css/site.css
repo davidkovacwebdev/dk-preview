@@ -376,6 +376,16 @@ p { text-wrap: pretty; }
 	background: radial-gradient(closest-side, color-mix(in srgb, var(--dk-accent) 22%, transparent), transparent);
 }
 
+/* ---------- Privacy page ---------- */
+
+.privacy-policy #main { padding-block: clamp(3rem, 6vw, 5rem); }
+.privacy-policy #main > *, .privacy-policy .wp-block-post-content > * { max-width: var(--wp--style--global--wide-size); }
+.privacy-policy #main h1 { margin: 0; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); line-height: 1.08; }
+.privacy-policy #main h2 { margin: 0; font-size: 1.375rem; line-height: 1.3; }
+.privacy-policy #main .wp-block-columns { margin-block: 0; padding-block: 1.75rem; gap: .75rem 3rem; border-top: 1px solid var(--dk-line); }
+.privacy-policy #main .wp-block-column > * { margin-block: 0; }
+.privacy-policy #main .wp-block-column > * + * { margin-top: .75rem; }
+
 /* ---------- Footer ---------- */
 
 .dk-footer {
@@ -385,7 +395,13 @@ p { text-wrap: pretty; }
 	color: var(--dk-muted);
 }
 .dk-footer .wp-block-site-title { font-size: .875rem; }
+.dk-footer .alignwide { gap: .75rem .35em; }
+.dk-footer .wp-block-site-title::after { content: ","; }
+.dk-footer .dk-copy { margin: 0 auto 0 0; font-size: inherit; color: inherit; }
+.dk-footer .dk-copy small { margin-inline-start: .75rem; font-size: .75rem; }
+.dk-footer .wp-block-navigation ul { gap: .5rem 1.5rem; }
 .dk-footer .wp-block-navigation-item__content { color: var(--dk-muted); }
+.dk-footer .wp-block-navigation-item__content:hover { color: var(--dk-text); }
 
 /* ---------- Motion (off for reduced-motion users) ---------- */
 
